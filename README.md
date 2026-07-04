@@ -14,4 +14,4 @@ process of proposing and merging a change, not the code itself.
 python greet.py
 ```
 
-This will recieve a name and print a greeting to the console.
+This will print a greeting to the console.
